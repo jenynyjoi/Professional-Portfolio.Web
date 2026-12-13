@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "build": "tailwindcss -i ./src/css/main.css -o ./dist/styles.css --minify",
+    "build:site": "npm run build && node scripts/make-public.js",
     "watch": "tailwindcss -i ./src/css/main.css -o ./dist/styles.css --watch",
     "serve": "serve .",
     "dev": "concurrently \"npm:watch\" \"npm:serve\""
