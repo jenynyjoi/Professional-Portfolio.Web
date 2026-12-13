@@ -1,0 +1,1 @@
+(function(){try{var t=new Date().toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"});document.querySelectorAll(".pubdate").forEach(function(e){e.textContent=t})}catch(x){}})();
