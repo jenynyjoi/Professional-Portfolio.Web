@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # The Jenny Edition (ny–)
 
 A scroll-driven portfolio: illustrated landscape, an envelope that opens into a newspaper front page, project stories, résumé and a contact letter.
@@ -59,3 +60,6 @@ Until a key is added, the button falls back to opening the visitor's email app.
 
 Push to GitHub, then connect the repo to Cloudflare Pages, Netlify or Vercel.
 Build command: `npm run build`. Output directory: `.` (the project root).
+=======
+# Professional-Portfolio.Web
+>>>>>>> eb659e6f20b63bb34af2e4cbbfa7160b7f0711ec
