@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # The Jenny Edition (ny–)
 
 A scroll-driven portfolio: illustrated landscape, an envelope that opens into a newspaper front page, project stories, résumé and a contact letter.
@@ -50,7 +50,7 @@ Before deploying run `npm run build` to refresh `dist/styles.css`.
 
 ## Contact form (sends real messages)
 
-1. Go to https://web3forms.com, enter `orquiolajennyjoy@gmail.com` and get your free access key by email.
+1. Go to https://web3forms.com, enter `email` and get your free access key by email.
 2. Open `assets/js/contact.js` and replace `PASTE_YOUR_ACCESS_KEY_HERE` with that key.
 3. Save, reload, and send yourself a test letter. It arrives in your inbox.
 
@@ -62,4 +62,4 @@ Push to GitHub, then connect the repo to Cloudflare Pages, Netlify or Vercel.
 Build command: `npm run build`. Output directory: `.` (the project root).
 =======
 # Professional-Portfolio.Web
->>>>>>> eb659e6f20b63bb34af2e4cbbfa7160b7f0711ec
+
